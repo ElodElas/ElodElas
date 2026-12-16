@@ -29,7 +29,7 @@ A plataforma reúne recursos que ajudam mulheres a encontrar oportunidades profi
 
 Mais do que um ambiente digital, o projeto busca incentivar a autonomia, o desenvolvimento pessoal e profissional e a conexão entre mulheres.
 
-> 🌷 **Juntas somos mais fortes.**
+> 🌷 **Acolher para florescer. Unir para fortalecer.**
 
 ---
 
