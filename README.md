@@ -17,7 +17,7 @@ Uma plataforma digital criada para conectar mulheres a oportunidades, informaç�
 
 <!-- Substitua pelo print da página inicial. Salve a imagem em img/README/preview-home.png -->
 
-![Página inicial do Elo d'Elas](img/README/preview-home.png)
+![Página inicial do Elo d'Elas](TelaInicialEloDelas.jpeg)
 
 ---
 
